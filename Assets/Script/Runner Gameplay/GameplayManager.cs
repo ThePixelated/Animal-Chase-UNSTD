@@ -1,8 +1,9 @@
+using TMPro;
 using UnityEngine;
 
 public class GameplayManager : MonoBehaviour
 {
-    public int Distance { get; private set; }
+    public int Distance { get; private set; } = 0;
     public int Collectible { get; private set; }
 
 
@@ -14,18 +15,28 @@ public class GameplayManager : MonoBehaviour
     [SerializeField] private GameObject pauseViewport;
     [SerializeField] private GameObject endGameViewport;
 
+    [Header("Gameplay Section")]
+    [SerializeField] private TextMeshProUGUI distanceTxt;
+    [SerializeField] private TextMeshProUGUI collectibleTxt;
+
+    [Header("End Game Section")]
+    [SerializeField] private TextMeshProUGUI distanceEndTxt;
+    [SerializeField] private TextMeshProUGUI collectibleEndTxt;
+
     private float _elapseTime;
 
     private void OnEnable()
     {
         GameManager.onGameStart += Initialization;
         GameManager.onGameStart += CalculateConvertion;
+        GameManager.onGameEnd += EndShowcase;
     }
 
     private void OnDisable()
     {
         GameManager.onGameStart -= Initialization;
         GameManager.onGameStart -= CalculateConvertion;
+        GameManager.onGameEnd -= EndShowcase;
     }
 
     private void Initialization()
@@ -33,6 +44,13 @@ public class GameplayManager : MonoBehaviour
         gameplayViewport.SetActive(true);
         pauseViewport.SetActive(false);
         endGameViewport.SetActive(false);
+    }
+
+    private void EndShowcase()
+    {
+        endGameViewport.SetActive(true);
+        distanceEndTxt.text = Distance.ToString();
+        //collectibleEndTxt.text = ;
     }
 
     private void CalculateConvertion()
@@ -43,9 +61,11 @@ public class GameplayManager : MonoBehaviour
     private void Update()
     {
         if (GameManager.CurrentGameState == GameState.PLAYING)
-            return;
-        
-        _elapseTime = distancePoint * Time.time;
-        Distance = (int)_elapseTime;
+        {
+            _elapseTime = distancePoint * Time.time;
+            Distance = (int)_elapseTime;
+
+            distanceTxt.text = Distance.ToString();
+        }
     }
 }
