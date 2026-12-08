@@ -18,13 +18,13 @@ public class HUDManager : MonoBehaviour
     private void OnEnable()
     {
         GameManager.onGameStart += DisableHomeHUD;
-        GameManager.onGameEnd += EnableGameOverHUD;
+        //GameManager.onGameEnd += EnableGameOverHUD;
     }
 
     private void OnDisable()
     {
         GameManager.onGameStart -= DisableHomeHUD;
-        GameManager.onGameEnd -= EnableGameOverHUD;
+        //GameManager.onGameEnd -= EnableGameOverHUD;
     }
 
     private void DisableHomeHUD()
@@ -34,14 +34,14 @@ public class HUDManager : MonoBehaviour
         gameplayHUD.SetActive(true);
     }
 
-    private void EnableGameOverHUD()
-    {
-        gameOverHUD.SetActive(true);
-        journeyEndTxt.text = PlayerManager.JourneyPlayer.ToString();
-    }
+    //private void EnableGameOverHUD()
+    //{
+    //    gameOverHUD.SetActive(true);
+    //    //journeyEndTxt.text = PlayerManager.JourneyPlayer.ToString();
+    //}
 
-    private void Update()
-    {
-        journeyGameplayTxt.text = PlayerManager.JourneyPlayer.ToString();
-    }
+    //private void Update()
+    //{
+    //    //journeyGameplayTxt.text = PlayerManager.JourneyPlayer.ToString();
+    //}
 }

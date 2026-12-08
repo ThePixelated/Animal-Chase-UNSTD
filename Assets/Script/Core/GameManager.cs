@@ -7,7 +7,6 @@ public class GameManager : MonoBehaviour
     public static GameState CurrentGameState { get; private set; } = GameState.MAINMENU;
     public static LevelMap CurrentLevelMap { get; private set; } = LevelMap.PLAIN;
     public static Action onGameStart;
-    public static void GameStart() => onGameStart?.Invoke();
     public static Action onGameEnd;
 
     public static void EndGame()
@@ -16,26 +15,25 @@ public class GameManager : MonoBehaviour
         SetGameState(GameState.ENDGAME);
     }
 
-    public static void StartGame()
-    {
-        GameStart();
-        SetGameState(GameState.PLAYING);
-    }
+    public static void GameStart() => onGameStart?.Invoke();
+    public static void StartGame() { GameStart(); SetGameState(GameState.PLAYING); }
 
-    public void PauseState() { CurrentGameState = GameState.PAUSE; }
-    public void PlayState() { GameStart(); CurrentGameState = GameState.PLAYING; }
-    public void GoToScene(string targetScene)
-    {
-        SceneManager.LoadScene(targetScene);
-    }
-    public void QuitApp()
-    {
-        Application.Quit();
-    }
+    public void PauseState() { CurrentGameState = GameState.PAUSE; } // For button purposes
+    public void PlayState() { GameStart(); CurrentGameState = GameState.PLAYING; } // For button purposes
 
     public static void SetGameState(GameState targetState)
     {
         CurrentGameState = targetState;
+    }
+
+    public void GoToScene(string targetScene)
+    {
+        SceneManager.LoadScene(targetScene);
+    }
+
+    public void QuitApp()
+    {
+        Application.Quit();
     }
 }
 

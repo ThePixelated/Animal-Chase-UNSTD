@@ -3,12 +3,12 @@ using UnityEngine;
 
 public class PlayerManager : MonoBehaviour
 {
-    public static float JourneyPlayer { get; private set; }
+    //public static float JourneyPlayer { get; private set; }
 
     [SerializeField] private Animator playerAnim;
-    [SerializeField] private float calcJourneyPoint = 1f;
+    //[SerializeField] private float calcJourneyPoint = 1f;
 
-    private float elapsedJourney;
+    //private float elapsedJourney;
 
     private void OnEnable()
     {
@@ -24,8 +24,8 @@ public class PlayerManager : MonoBehaviour
 
     private void PlayAnim()
     {
-        elapsedJourney = 0f;
-        JourneyPlayer = 0f;
+        //elapsedJourney = 0f;
+        //JourneyPlayer = 0f;
 
         playerAnim.enabled = true;
     }
@@ -40,7 +40,7 @@ public class PlayerManager : MonoBehaviour
         if (GameManager.CurrentGameState != GameState.PLAYING)
             return;
 
-        elapsedJourney += calcJourneyPoint * Time.deltaTime;
-        JourneyPlayer = elapsedJourney;
+        //elapsedJourney += calcJourneyPoint * Time.deltaTime;
+        //JourneyPlayer = elapsedJourney;
     }
 }
