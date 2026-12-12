@@ -16,8 +16,18 @@ public class DataPersistent_Testlab : MonoBehaviour
     private string _headerMc = "Main Currency: ";
     private string _headerMiles = "Miles: ";
 
-    public void ClearMc() => RenderText(McTxt, _headerMc, "0", "c");
-    public void ClearMiles() => RenderText(MilesTxt, _headerMiles, "0", " m");
+    public void ClearMc()
+    {
+        _Mc = 0;
+        StepperMcTxt.text = "0";
+        RenderText(McTxt, _headerMc, "0", "c");
+    }
+    public void ClearMiles()
+    {
+        _Miles = 0;
+        StepperMilesTxt.text = "0";
+        RenderText(MilesTxt, _headerMiles, "0", " m");
+    }
     public void ClearAll() { ClearMc(); ClearMiles(); }
 
     public void SaveMC()

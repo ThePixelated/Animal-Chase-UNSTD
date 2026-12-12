@@ -1,0 +1,600 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d28929163177854babc70e490279c59, type: 3}
+  m_Name: Flag_SO
+  m_EditorClassIdentifier: Assembly-CSharp::FlagDatabase
+  CountryDatas:
+  - CountryName: Afghanistan
+    CountryIndexID: 0
+    CountrySprite: {fileID: 4254223176165645085, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Albania
+    CountryIndexID: 1
+    CountrySprite: {fileID: 1063653016, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Algeria
+    CountryIndexID: 2
+    CountrySprite: {fileID: 579819542, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Andorra
+    CountryIndexID: 3
+    CountrySprite: {fileID: 329921164, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Angola
+    CountryIndexID: 4
+    CountrySprite: {fileID: -1455663627, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Antigua and Barbuda
+    CountryIndexID: 5
+    CountrySprite: {fileID: -1482936968, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Argentina
+    CountryIndexID: 6
+    CountrySprite: {fileID: -1452783073, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Armenia
+    CountryIndexID: 7
+    CountrySprite: {fileID: 2085244224, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Australia
+    CountryIndexID: 8
+    CountrySprite: {fileID: -1993965577, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Austria
+    CountryIndexID: 9
+    CountrySprite: {fileID: -270393296, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Azerbaijan
+    CountryIndexID: 10
+    CountrySprite: {fileID: -1769570816, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Bahamas
+    CountryIndexID: 11
+    CountrySprite: {fileID: 1890261200, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Bahrain
+    CountryIndexID: 12
+    CountrySprite: {fileID: -1702778743, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Bangladesh
+    CountryIndexID: 13
+    CountrySprite: {fileID: 713556108, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Barbados
+    CountryIndexID: 14
+    CountrySprite: {fileID: 1305204983, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Belarus
+    CountryIndexID: 15
+    CountrySprite: {fileID: 50471746, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Belgium
+    CountryIndexID: 16
+    CountrySprite: {fileID: -1469971279, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Belize
+    CountryIndexID: 17
+    CountrySprite: {fileID: 1493206071, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Benin
+    CountryIndexID: 18
+    CountrySprite: {fileID: -1915085966, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Bhutan
+    CountryIndexID: 19
+    CountrySprite: {fileID: -709732704, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Bolivia
+    CountryIndexID: 20
+    CountrySprite: {fileID: -1879910903, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Bosnia and Herzegovina
+    CountryIndexID: 21
+    CountrySprite: {fileID: -277664082, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Botswana
+    CountryIndexID: 22
+    CountrySprite: {fileID: 995168363, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Brazil
+    CountryIndexID: 23
+    CountrySprite: {fileID: -1050967812, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Brunei
+    CountryIndexID: 24
+    CountrySprite: {fileID: -259106955, guid: bafe957cc1e9df24fbd15f08af974867, type: 3}
+  - CountryName: Bulgaria
+    CountryIndexID: 25
+    CountrySprite: {fileID: 6454311603220934089, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Burkina Faso
+    CountryIndexID: 26
+    CountrySprite: {fileID: -1204346838, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Burundi
+    CountryIndexID: 27
+    CountrySprite: {fileID: -1323072131, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Cabo Verde
+    CountryIndexID: 28
+    CountrySprite: {fileID: -353470, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Cambodia
+    CountryIndexID: 29
+    CountrySprite: {fileID: 1865093088, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Cameroon
+    CountryIndexID: 30
+    CountrySprite: {fileID: -1799398089, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Canada
+    CountryIndexID: 31
+    CountrySprite: {fileID: 1595489655, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Central African Republic
+    CountryIndexID: 32
+    CountrySprite: {fileID: 295811541, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Chad
+    CountryIndexID: 33
+    CountrySprite: {fileID: -450443541, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Chile
+    CountryIndexID: 34
+    CountrySprite: {fileID: 791554256, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: China
+    CountryIndexID: 35
+    CountrySprite: {fileID: 1372585509, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Colombia
+    CountryIndexID: 36
+    CountrySprite: {fileID: 1565572506, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Comoros
+    CountryIndexID: 37
+    CountrySprite: {fileID: -367790459, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Congo
+    CountryIndexID: 38
+    CountrySprite: {fileID: -207046183, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Costa Rica
+    CountryIndexID: 39
+    CountrySprite: {fileID: -2033317063, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Cote d'Ivoire
+    CountryIndexID: 40
+    CountrySprite: {fileID: -40332152, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Croatia
+    CountryIndexID: 41
+    CountrySprite: {fileID: 499557366, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Cuba
+    CountryIndexID: 42
+    CountrySprite: {fileID: 1063414499, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Cyprus
+    CountryIndexID: 43
+    CountrySprite: {fileID: -1207748645, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Czechia
+    CountryIndexID: 44
+    CountrySprite: {fileID: 1324770010, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Democratic Republic of the Congo
+    CountryIndexID: 45
+    CountrySprite: {fileID: 1083522820, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Denmark
+    CountryIndexID: 46
+    CountrySprite: {fileID: 1631549013, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Djibouti
+    CountryIndexID: 47
+    CountrySprite: {fileID: 842435582, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Dominica
+    CountryIndexID: 48
+    CountrySprite: {fileID: 1596795083, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Dominican Republic
+    CountryIndexID: 49
+    CountrySprite: {fileID: -1134269134, guid: 89fe91aaa4ecb8a43894343cae7c66db, type: 3}
+  - CountryName: Ecuador
+    CountryIndexID: 50
+    CountrySprite: {fileID: 6377644641138568421, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Egypt
+    CountryIndexID: 51
+    CountrySprite: {fileID: 1590736577, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: El Salvador
+    CountryIndexID: 52
+    CountrySprite: {fileID: -142640999, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Equatorial Guinea
+    CountryIndexID: 53
+    CountrySprite: {fileID: 1195449648, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Eritrea
+    CountryIndexID: 54
+    CountrySprite: {fileID: 1098427896, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Estonia
+    CountryIndexID: 55
+    CountrySprite: {fileID: 1773568749, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Eswatini
+    CountryIndexID: 56
+    CountrySprite: {fileID: -866999457, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Ethiopia
+    CountryIndexID: 57
+    CountrySprite: {fileID: -1894814682, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Fiji
+    CountryIndexID: 58
+    CountrySprite: {fileID: -819167809, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Finland
+    CountryIndexID: 59
+    CountrySprite: {fileID: -143859197, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: France
+    CountryIndexID: 60
+    CountrySprite: {fileID: 1472685396, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Gabon
+    CountryIndexID: 61
+    CountrySprite: {fileID: 513061688, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Gambia
+    CountryIndexID: 62
+    CountrySprite: {fileID: -2025270355, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Georgia
+    CountryIndexID: 63
+    CountrySprite: {fileID: 410129175, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Germany
+    CountryIndexID: 64
+    CountrySprite: {fileID: -949474123, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Ghana
+    CountryIndexID: 65
+    CountrySprite: {fileID: -801306027, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Greece
+    CountryIndexID: 66
+    CountrySprite: {fileID: -1494270237, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Grenada
+    CountryIndexID: 67
+    CountrySprite: {fileID: 928466393, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Guatemala
+    CountryIndexID: 68
+    CountrySprite: {fileID: -1728763846, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Guinea
+    CountryIndexID: 69
+    CountrySprite: {fileID: 1037287861, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Guinea-Bissau
+    CountryIndexID: 70
+    CountrySprite: {fileID: 834172660, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Guyana
+    CountryIndexID: 71
+    CountrySprite: {fileID: 1180929409, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Haiti
+    CountryIndexID: 72
+    CountrySprite: {fileID: -1271403165, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Holy See
+    CountryIndexID: 73
+    CountrySprite: {fileID: -209497190, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Honduras
+    CountryIndexID: 74
+    CountrySprite: {fileID: 877489775, guid: ae5c6f5f780540b4b863e0129d06a2d4, type: 3}
+  - CountryName: Hungary
+    CountryIndexID: 75
+    CountrySprite: {fileID: -4561430616524880090, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Iceland
+    CountryIndexID: 76
+    CountrySprite: {fileID: 1452118538, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: India
+    CountryIndexID: 77
+    CountrySprite: {fileID: 1534777962, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Indonesia
+    CountryIndexID: 78
+    CountrySprite: {fileID: -2097517039, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Iran
+    CountryIndexID: 79
+    CountrySprite: {fileID: -664398998, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Iraq
+    CountryIndexID: 80
+    CountrySprite: {fileID: 834861585, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Ireland
+    CountryIndexID: 81
+    CountrySprite: {fileID: 612200941, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Israel
+    CountryIndexID: 82
+    CountrySprite: {fileID: -858512198, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Italy
+    CountryIndexID: 83
+    CountrySprite: {fileID: -933216489, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Jamaica
+    CountryIndexID: 84
+    CountrySprite: {fileID: -619963851, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Japan
+    CountryIndexID: 85
+    CountrySprite: {fileID: 1272751245, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Jordan
+    CountryIndexID: 86
+    CountrySprite: {fileID: 2049063744, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Kazakhstan
+    CountryIndexID: 87
+    CountrySprite: {fileID: -1416610477, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Kenya
+    CountryIndexID: 88
+    CountrySprite: {fileID: 575559453, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Kiribati
+    CountryIndexID: 89
+    CountrySprite: {fileID: -377391593, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Kuwait
+    CountryIndexID: 90
+    CountrySprite: {fileID: 462809625, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Kyrgyzstan
+    CountryIndexID: 91
+    CountrySprite: {fileID: 1958616312, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Laos
+    CountryIndexID: 92
+    CountrySprite: {fileID: 2114536836, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Latvia
+    CountryIndexID: 93
+    CountrySprite: {fileID: -1247102670, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Lebanon
+    CountryIndexID: 94
+    CountrySprite: {fileID: -1357829491, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Lesotho
+    CountryIndexID: 95
+    CountrySprite: {fileID: -626046211, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Liberia
+    CountryIndexID: 96
+    CountrySprite: {fileID: 109560872, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Libya
+    CountryIndexID: 97
+    CountrySprite: {fileID: -1638907845, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Liechtenstein
+    CountryIndexID: 98
+    CountrySprite: {fileID: 896963044, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Lithuania
+    CountryIndexID: 99
+    CountrySprite: {fileID: -278802555, guid: d52254773070ff64e9540b5e1a5f40c0, type: 3}
+  - CountryName: Luxembourg
+    CountryIndexID: 100
+    CountrySprite: {fileID: 4974394553169939368, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Madagascar
+    CountryIndexID: 101
+    CountrySprite: {fileID: -1050569955, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Malawi
+    CountryIndexID: 102
+    CountrySprite: {fileID: -2002007932, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Malaysia
+    CountryIndexID: 103
+    CountrySprite: {fileID: 1499272722, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Maldives
+    CountryIndexID: 104
+    CountrySprite: {fileID: 597196535, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Mali
+    CountryIndexID: 105
+    CountrySprite: {fileID: -92891354, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Malta
+    CountryIndexID: 106
+    CountrySprite: {fileID: -63736198, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Marshall Islands
+    CountryIndexID: 107
+    CountrySprite: {fileID: -423011228, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Mauritania
+    CountryIndexID: 108
+    CountrySprite: {fileID: 1987128003, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Mauritius
+    CountryIndexID: 109
+    CountrySprite: {fileID: 1598371255, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Mexico
+    CountryIndexID: 110
+    CountrySprite: {fileID: -1294330421, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Micronesia
+    CountryIndexID: 111
+    CountrySprite: {fileID: 1193601425, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Moldova
+    CountryIndexID: 112
+    CountrySprite: {fileID: -2137236665, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Monaco
+    CountryIndexID: 113
+    CountrySprite: {fileID: -1274117034, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Mongolia
+    CountryIndexID: 114
+    CountrySprite: {fileID: 1858354286, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Montenegro
+    CountryIndexID: 115
+    CountrySprite: {fileID: 875028375, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Morocco
+    CountryIndexID: 116
+    CountrySprite: {fileID: -1140820382, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Mozambique
+    CountryIndexID: 117
+    CountrySprite: {fileID: -1664602779, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Myanmar
+    CountryIndexID: 118
+    CountrySprite: {fileID: 2116278687, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Namibia
+    CountryIndexID: 119
+    CountrySprite: {fileID: 1331953368, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Nauru
+    CountryIndexID: 120
+    CountrySprite: {fileID: -866521188, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Nepal
+    CountryIndexID: 121
+    CountrySprite: {fileID: -1898518440, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Netherlands
+    CountryIndexID: 122
+    CountrySprite: {fileID: 1823044406, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: New Zealand
+    CountryIndexID: 123
+    CountrySprite: {fileID: 2105444381, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Nicaragua
+    CountryIndexID: 124
+    CountrySprite: {fileID: -251194056, guid: 4edefdd08bd5e5947abfbd2983cfd3ad, type: 3}
+  - CountryName: Niger
+    CountryIndexID: 125
+    CountrySprite: {fileID: -9183892681831738506, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Nigeria
+    CountryIndexID: 126
+    CountrySprite: {fileID: 1787777407, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: North Korea
+    CountryIndexID: 127
+    CountrySprite: {fileID: 1849448701, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: North Macedonia
+    CountryIndexID: 128
+    CountrySprite: {fileID: 1375203656, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Norway
+    CountryIndexID: 129
+    CountrySprite: {fileID: 43509999, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Oman
+    CountryIndexID: 130
+    CountrySprite: {fileID: -1061707439, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Pakistan
+    CountryIndexID: 131
+    CountrySprite: {fileID: 1152330046, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Palau
+    CountryIndexID: 132
+    CountrySprite: {fileID: 1902797453, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Palestine
+    CountryIndexID: 133
+    CountrySprite: {fileID: 722785640, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Panama
+    CountryIndexID: 134
+    CountrySprite: {fileID: 2053272626, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Papua New Guinea
+    CountryIndexID: 135
+    CountrySprite: {fileID: 1613537761, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Paraguay
+    CountryIndexID: 136
+    CountrySprite: {fileID: 1211754177, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Peru
+    CountryIndexID: 137
+    CountrySprite: {fileID: 768892693, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Philippines
+    CountryIndexID: 138
+    CountrySprite: {fileID: -296065388, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Poland
+    CountryIndexID: 139
+    CountrySprite: {fileID: 698783396, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Portugal
+    CountryIndexID: 140
+    CountrySprite: {fileID: 861097364, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Qatar
+    CountryIndexID: 141
+    CountrySprite: {fileID: -2063856878, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Romania
+    CountryIndexID: 142
+    CountrySprite: {fileID: 1017467595, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Russia
+    CountryIndexID: 143
+    CountrySprite: {fileID: -2027408851, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Rwanda
+    CountryIndexID: 144
+    CountrySprite: {fileID: -1144504064, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Saint Kitts and Nevis
+    CountryIndexID: 145
+    CountrySprite: {fileID: 970909888, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Saint Lucia
+    CountryIndexID: 146
+    CountrySprite: {fileID: 1005400413, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Saint Vincent and the Grenadines
+    CountryIndexID: 147
+    CountrySprite: {fileID: 1167044439, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Samoa
+    CountryIndexID: 148
+    CountrySprite: {fileID: 1172049232, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: San Marino
+    CountryIndexID: 149
+    CountrySprite: {fileID: 651532474, guid: 65112b6ac5d21c444aae2ada8f16b35e, type: 3}
+  - CountryName: Sao Tome and Principe
+    CountryIndexID: 150
+    CountrySprite: {fileID: 2494435282445522577, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Saudi Arabia
+    CountryIndexID: 151
+    CountrySprite: {fileID: 867269095, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Senegal
+    CountryIndexID: 152
+    CountrySprite: {fileID: 487001070, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Serbia
+    CountryIndexID: 153
+    CountrySprite: {fileID: 1077230050, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Seychelles
+    CountryIndexID: 154
+    CountrySprite: {fileID: -683874286, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Sierra Leone
+    CountryIndexID: 155
+    CountrySprite: {fileID: -1423915083, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Singapore
+    CountryIndexID: 156
+    CountrySprite: {fileID: -422920286, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Slovakia
+    CountryIndexID: 157
+    CountrySprite: {fileID: 510091733, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Slovenia
+    CountryIndexID: 158
+    CountrySprite: {fileID: 1593839539, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Solomon Islands
+    CountryIndexID: 159
+    CountrySprite: {fileID: 2133097997, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Somalia
+    CountryIndexID: 160
+    CountrySprite: {fileID: 93828494, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: South Africa
+    CountryIndexID: 161
+    CountrySprite: {fileID: 954213794, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: South Korea
+    CountryIndexID: 162
+    CountrySprite: {fileID: 117083896, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: South Sudan
+    CountryIndexID: 163
+    CountrySprite: {fileID: 50071959, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Spain
+    CountryIndexID: 164
+    CountrySprite: {fileID: 49492946, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Sri Lanka
+    CountryIndexID: 165
+    CountrySprite: {fileID: 695299312, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Sudan
+    CountryIndexID: 166
+    CountrySprite: {fileID: -881061088, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Suriname
+    CountryIndexID: 167
+    CountrySprite: {fileID: 1377497917, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Sweden
+    CountryIndexID: 168
+    CountrySprite: {fileID: 613467841, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Switzerland
+    CountryIndexID: 169
+    CountrySprite: {fileID: -539419449, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Syria
+    CountryIndexID: 170
+    CountrySprite: {fileID: 141600506, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Tajikistan
+    CountryIndexID: 171
+    CountrySprite: {fileID: -858832204, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Tanzania
+    CountryIndexID: 172
+    CountrySprite: {fileID: 466431507, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Thailand
+    CountryIndexID: 173
+    CountrySprite: {fileID: -2030608113, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Timor-Leste
+    CountryIndexID: 174
+    CountrySprite: {fileID: -234091665, guid: c5b5ef3b4aef8f945acd0833c3168be1, type: 3}
+  - CountryName: Togo
+    CountryIndexID: 175
+    CountrySprite: {fileID: -675520156355238412, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Tonga
+    CountryIndexID: 176
+    CountrySprite: {fileID: 791249016, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Trinidad and Tobago
+    CountryIndexID: 177
+    CountrySprite: {fileID: 43335510, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Tunisia
+    CountryIndexID: 178
+    CountrySprite: {fileID: -494287620, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Turkey
+    CountryIndexID: 179
+    CountrySprite: {fileID: -2005475170, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Turkmenistan
+    CountryIndexID: 180
+    CountrySprite: {fileID: -490032179, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Tuvalu
+    CountryIndexID: 181
+    CountrySprite: {fileID: 1402217172, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Uganda
+    CountryIndexID: 182
+    CountrySprite: {fileID: 35536209, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Ukraine
+    CountryIndexID: 183
+    CountrySprite: {fileID: -1887097361, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: United Arab Emirates
+    CountryIndexID: 184
+    CountrySprite: {fileID: 705933342, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: United Kingdom
+    CountryIndexID: 185
+    CountrySprite: {fileID: 107208928, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: United States
+    CountryIndexID: 186
+    CountrySprite: {fileID: 452164358, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Uruguay
+    CountryIndexID: 187
+    CountrySprite: {fileID: -1855076347, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Uzbekistan
+    CountryIndexID: 188
+    CountrySprite: {fileID: -1750570532, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Vanuatu
+    CountryIndexID: 189
+    CountrySprite: {fileID: 44046066, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Venezuela
+    CountryIndexID: 190
+    CountrySprite: {fileID: 1976777963, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Vietnam
+    CountryIndexID: 191
+    CountrySprite: {fileID: 1008804538, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Yemen
+    CountryIndexID: 192
+    CountrySprite: {fileID: 295053478, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Zambia
+    CountryIndexID: 193
+    CountrySprite: {fileID: -1089143, guid: 3b257de63acaa944584991b57adeda00, type: 3}
+  - CountryName: Zimbabwe
+    CountryIndexID: 194
+    CountrySprite: {fileID: 1292963382, guid: 3b257de63acaa944584991b57adeda00, type: 3}
