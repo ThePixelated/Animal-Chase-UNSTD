@@ -13,6 +13,8 @@ public class UIInfoPlayer : MonoBehaviour
     [SerializeField] private TextMeshProUGUI playTimeTxt;
     [SerializeField] private TextMeshProUGUI joinedDateTxt;
 
+    [SerializeField] private bool _joinedDateTimeVisible = true;
+
     private void Start()
     {
         var data = PlayerData.Data.InfoPlayer;
@@ -23,7 +25,13 @@ public class UIInfoPlayer : MonoBehaviour
         animalTxt.text = data.Animal.ToString();
         totalAnimalTxt.text = data.TotalAnimal.ToString();
         animalUnlockedTxt.text = data.AnimalUnlocked.ToString();
-        playTimeTxt.text = data.PlayTime.ToString();
-        joinedDateTxt.text = data.JoinedDate.ToString();
+
+        int spaceIndex = data.JoinedDate.IndexOf(" ");
+        string parseDate = data.JoinedDate.ToString();
+        string subset = parseDate.Substring(0, (_joinedDateTimeVisible ? parseDate.Length: spaceIndex));
+        joinedDateTxt.text = subset;
+
+        TimeSpan time = TimeSpan.FromSeconds(data.PlayTime);
+        playTimeTxt.text = time.Hours.ToString() + "h " + time.Minutes.ToString() + "minutes";
     }
 }

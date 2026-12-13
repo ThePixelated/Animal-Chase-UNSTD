@@ -15,27 +15,34 @@ public class PlayerData : MonoBehaviour
         if (loadedData != null)
         {
             Data = loadedData;
+            Debug.Log("DATA LOADED!");
+            SaveSystem.PrintJSONData();
         }
         else
         {
             // buatin method first time innitialization
+            Debug.LogWarning("CREATE NEW DATA!");
 
             Data.UserID = "UID" + Guid.NewGuid().ToString();
-            Data.InfoPlayer = new InfoPlayer();
-            Data.InfoPlayer.Miles = 0;
-            Data.InfoPlayer.MainCurrency = 0;
-            Data.InfoPlayer.TotalMainCurreny = 0;
-            Data.InfoPlayer.Animal = 0;
-            Data.InfoPlayer.TotalAnimal = 0;
-            Data.InfoPlayer.AnimalUnlocked = 0;
-            Data.InfoPlayer.PlayTime = 0;
-            Data.InfoPlayer.JoinedDate = DateTime.Today;
+            Data.InfoPlayer = new InfoPlayer
+            {
+                Miles = 0,
+                MainCurrency = 0,
+                TotalMainCurreny = 0,
+                Animal = 0,
+                TotalAnimal = 0,
+                AnimalUnlocked = 0,
+                PlayTime = 0,
+                JoinedDate = DateTime.Now.ToString()
+            };
             Data.CountryData = flagDatabase.CountryDatas[76]; // hardcoded index "78 indonesia" harusnya tapi jadi iceland
 
-
+            Data.ItemPlayer = new ItemPlayer();
 
             SavePlayerData();
-            //Debug.Log(Data.CountryData.CountryName);
+
+            SaveSystem.PrintJSONData();
+            Debug.Log(Data.InfoPlayer.JoinedDate);
         }
         
     }
@@ -51,6 +58,25 @@ public class PlayerData : MonoBehaviour
         Data.UserID = newData;
         SavePlayerData();
     }
+
+    public static void SetPlaytime(int newData)
+    {
+        Data.InfoPlayer.PlayTime = newData;
+        SavePlayerData();
+    }
+
+    public static void SetMiles(int newData)
+    {
+        Data.InfoPlayer.Miles += newData;
+        SavePlayerData();
+    }
+
+    public static void SetMainCurrency(int newData)
+    {
+        Data.InfoPlayer.MainCurrency += newData;
+        SavePlayerData();
+    }
+
 
     private static void SavePlayerData()
     {

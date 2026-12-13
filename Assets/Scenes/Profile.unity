@@ -231,6 +231,7 @@ MonoBehaviour:
   animalUnlockedTxt: {fileID: 338640772}
   playTimeTxt: {fileID: 618916762}
   joinedDateTxt: {fileID: 1145216313}
+  _joinedDateTimeVisible: 1
 --- !u!4 &23202164
 Transform:
   m_ObjectHideFlags: 0

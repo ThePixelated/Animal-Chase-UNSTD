@@ -1,15 +1,15 @@
 using System;
-using UnityEngine;
 
-[System.Serializable]
+[Serializable]
 public class PlayerSaveData
 {
     public string UserID;
     public InfoPlayer InfoPlayer;
+    public ItemPlayer ItemPlayer;
     public CountryData CountryData;
 }
 
-[System.Serializable]
+[Serializable]
 public class InfoPlayer
 {
     public int Miles;
@@ -19,5 +19,11 @@ public class InfoPlayer
     public int TotalAnimal;
     public int AnimalUnlocked;
     public int PlayTime;
-    public DateTime JoinedDate;
+    public string JoinedDate;
+}
+
+[Serializable]
+public class ItemPlayer // DO NOT INTIALIZE
+{
+    public int Totem;
 }

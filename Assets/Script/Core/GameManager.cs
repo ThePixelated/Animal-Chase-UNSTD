@@ -35,6 +35,11 @@ public class GameManager : MonoBehaviour
     {
         Application.Quit();
     }
+
+    private void Update()
+    {
+        Playtime.UpdatePlaytime();
+    }
 }
 
 public enum GameState
