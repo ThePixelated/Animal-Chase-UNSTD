@@ -37,8 +37,8 @@ public class GameplayManager : MonoBehaviour
     public int Collectible { get; private set; }
     public int MainCurrency { get; private set; }
 
-    public int _prevMiles = 0;
-    public int _prevMainCurrency = 0;
+    private int _prevMiles = 0;
+    private int _prevMainCurrency = 0;
 
 
     private void Start()
@@ -139,6 +139,7 @@ public class GameplayManager : MonoBehaviour
         {
             _elapseTime += Time.deltaTime;
             Distance = Mathf.RoundToInt(_elapseTime * disntanceMultiplier);
+            Collectible = Mathf.RoundToInt(_elapseTime * disntanceMultiplier);
 
             m_UIGameplayPanel.RenderGameplayText();
         }

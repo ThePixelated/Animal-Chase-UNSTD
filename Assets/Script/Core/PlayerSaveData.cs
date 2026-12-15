@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 
 [Serializable]
 public class PlayerSaveData
@@ -7,6 +8,9 @@ public class PlayerSaveData
     public InfoPlayer InfoPlayer;
     public ItemPlayer ItemPlayer;
     public CountryData CountryData;
+    public int AnimalInUse;
+    public List<AnimalData> AnimalSanctuary;
+    public AnimalCollection AnimalCollection;
 }
 
 [Serializable]

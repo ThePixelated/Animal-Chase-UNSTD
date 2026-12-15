@@ -1,12 +1,11 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class PlayerData : MonoBehaviour
 {
-    //public static string CountryData { get; private set; }
-    //public static int Distance { get; private set; }
-    //public static int MainCurrency { get; private set; }
     [SerializeField] private FlagDatabase flagDatabase;
+    [SerializeField] private AnimalData_SO innitialAnimal; // siapin DB nama
     public static PlayerSaveData Data { get; private set; } = new PlayerSaveData(); // ini dimaujin ke script scene main menu, do not destroy
 
     private void Awake()
@@ -38,12 +37,15 @@ public class PlayerData : MonoBehaviour
             };
             Data.CountryData = new CountryData(); // hardcoded index "78 indonesia" harusnya tapi jadi iceland
             Data.CountryData = flagDatabase.DictCountryData["Indonesia"];
-
             Data.ItemPlayer = new ItemPlayer();
+            Data.AnimalInUse = 0;
+            Data.AnimalSanctuary = new List<AnimalData>();
+            Data.AnimalSanctuary = innitialAnimal.AnimalData;
+            Data.AnimalCollection = new AnimalCollection();
 
             SavePlayerData();
+            SaveSystem.PrintJSONData();
 
-            //SaveSystem.PrintJSONData();
             //Debug.Log(Data.InfoPlayer.JoinedDate);
         }
 
