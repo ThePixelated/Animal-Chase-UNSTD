@@ -25,6 +25,6 @@ public class SaveSystem : MonoBehaviour
 
     public static void PrintJSONData()
     {
-        Debug.LogAssertion(PlayerPrefs.GetString("PlayerSaveData", "DATA NULL"));
+        Debug.LogWarning(PlayerPrefs.GetString("PlayerSaveData", "DATA NULL"));
     }
 }

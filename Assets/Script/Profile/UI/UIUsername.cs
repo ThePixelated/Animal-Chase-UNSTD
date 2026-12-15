@@ -9,17 +9,17 @@ public class UIUsername : MonoBehaviour
 
     private void Start()
     {
-        usernameInputField.text = PlayerData.Data.UserID;
+        usernameInputField.text = PlayerData.Data.InfoPlayer.UserName;
     }
 
     public void OnEndEdit()
     {
         if (!string.IsNullOrEmpty(usernameInputField.text))
         {
-            PlayerData.SetUserID(usernameInputField.text);
+            PlayerData.SetUserName(usernameInputField.text);
             return;
         }
 
-        usernameInputField.text = PlayerData.Data.UserID;
+        usernameInputField.text = PlayerData.Data.InfoPlayer.UserName;
     }
 }

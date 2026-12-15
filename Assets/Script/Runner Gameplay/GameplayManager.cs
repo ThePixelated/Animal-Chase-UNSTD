@@ -8,7 +8,7 @@ public class GameplayManager : MonoBehaviour
 
 
     [SerializeField] private int distance;
-    [SerializeField] private float disntanceMultiplier = 1f;
+    [SerializeField] private float disntanceMultiplier = 1f; // itung"an no context biar nambahnya cepet aja ketika gameplay, ga direct ke kalkulasi akhir
 
     [SerializeField] private float maxRewardAd = 3;
 
@@ -37,11 +37,16 @@ public class GameplayManager : MonoBehaviour
     public int Collectible { get; private set; }
     public int MainCurrency { get; private set; }
 
+    public int _prevMiles = 0;
+    public int _prevMainCurrency = 0;
+
 
     private void Start()
     {
         Distance = 0;
         Collectible = 0;
+        _prevMiles = 0;
+        _prevMainCurrency = 0;
         m_UIGameplayPanel.RenderGameplayText();
     }
 
@@ -64,6 +69,12 @@ public class GameplayManager : MonoBehaviour
         endGameViewport.SetActive(false);
     }
 
+
+    private void ContinueGamePanel()
+    {
+        endGameViewport.SetActive(false);
+    }
+
     private void EndShowcase()
     {
         endGameViewport.SetActive(true);
@@ -75,27 +86,51 @@ public class GameplayManager : MonoBehaviour
 
     private void EndConvertionAndRendering()
     {
+        // cek dulu sama prev value, ada ga, kalo ada itung bedanya
         Miles = (int)(Distance * _milesConvertionConstant * 1 * 1); // Mileas = Distance * C * buff * item;
         MainCurrency = (int)(MainCurrency * _mainCurrencyConvertionConstant * 1 * 1); // MainCurrencty = COllectible * C * buff * item;
 
-        PlayerData.SetMiles(Miles);
-        PlayerData.SetMainCurrency(MainCurrency);
+        PlayerData.SetInfoPlayer((PlayerData.Data.InfoPlayer.Miles - _prevMiles) + Miles, ref PlayerData.Data.InfoPlayer.Miles);
+        PlayerData.SetInfoPlayer((PlayerData.Data.InfoPlayer.MainCurrency - _prevMainCurrency) + MainCurrency, ref PlayerData.Data.InfoPlayer.MainCurrency);
+        //PlayerData.SetMainCurrency(MainCurrency);
+
+        _prevMiles = Miles;
+        _prevMainCurrency = MainCurrency;
 
         m_UIEndPanel.ShowPanel();
     }
 
-    public void RewardAdButton()
+    public void RewardAdButton() // nanti pas instantiate, cek dulu avaiblility ad, ada ga, kalo ada instantiate
     {
+        m_UIEndPanel.RewardButton.interactable = false;
+
         int diffMiles = Miles;
         int diffMainCurrency = MainCurrency;
 
-        Miles *= (int)Mathf.Ceil(maxRewardAd);
-        MainCurrency *= (int)Mathf.Ceil(maxRewardAd);
+        Miles = (int)Mathf.Ceil(maxRewardAd * Miles);
+        MainCurrency = (int)Mathf.Ceil(maxRewardAd * MainCurrency);
 
-        PlayerData.SetMiles(Miles - diffMiles);
-        PlayerData.SetMainCurrency(MainCurrency - diffMainCurrency);
+        PlayerData.SetInfoPlayer(Miles - (Miles - diffMiles), ref PlayerData.Data.InfoPlayer.MainCurrency);
+        PlayerData.SetInfoPlayer(MainCurrency - (MainCurrency - diffMainCurrency), ref PlayerData.Data.InfoPlayer.MainCurrency);
 
-        m_UIEndPanel.ShowPanel();
+        _prevMiles = Miles;
+        _prevMainCurrency = MainCurrency;
+
+        m_UIEndPanel.ShowPanel(diffMiles, diffMainCurrency, false);
+    }
+
+    public void TotemUsageButton()
+    {
+        int manyTotem = PlayerData.Data.ItemPlayer.Totem;
+        if (manyTotem > 0)
+        {
+            ContinueGamePanel();
+            // activate player immunity
+            // wowo we wok de tok antek" aseng
+            manyTotem--;
+            PlayerData.SetItemPlayer(manyTotem, ref PlayerData.Data.ItemPlayer.Totem);
+            GameManager.ContinueGame();
+        }
     }
 
     private void Update()

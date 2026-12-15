@@ -4,7 +4,18 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "FlagDatabase", menuName = "Scriptable Objects/FlagDatabase")]
 public class FlagDatabase : ScriptableObject
 {
-    public List<CountryData> CountryDatas = new List<CountryData>();
+    public List<CountryData> ListCountryData = new List<CountryData>();
+
+    [SerializeField]
+    public Dictionary<string, CountryData> DictCountryData = new Dictionary<string, CountryData>();
+
+    private void OnValidate()
+    {
+        foreach (var item in ListCountryData)
+        {
+            DictCountryData.Add(item.CountryName, item);
+        }
+    }
 }
 
 [System.Serializable]

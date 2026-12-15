@@ -12,33 +12,38 @@ public class PlayerManager : MonoBehaviour
 
     private void OnEnable()
     {
-        GameManager.onGameStart += PlayAnim;
-        GameManager.onGameEnd += EndAnim;
+        //GameManager.onGameStart += PlayAnim;
+        //GameManager.onGameEnd += EndAnim;
     }
 
     private void OnDisable()
     {
-        GameManager.onGameStart -= PlayAnim;
-        GameManager.onGameEnd -= EndAnim;
+        //GameManager.onGameStart -= PlayAnim;
+        //GameManager.onGameEnd -= EndAnim;
     }
 
-    private void PlayAnim()
-    {
-        //elapsedJourney = 0f;
-        //JourneyPlayer = 0f;
+    //private void PlayAnim()
+    //{
+    //    //elapsedJourney = 0f;
+    //    //JourneyPlayer = 0f;
 
-        playerAnim.enabled = true;
-    }
+    //    playerAnim.enabled = true;
+    //}
 
-    private void EndAnim()
-    {
-        playerAnim.enabled = false;
-    }
+    //private void EndAnim()
+    //{
+    //    playerAnim.enabled = false;
+    //}
 
     private void Update()
     {
         if (GameManager.CurrentGameState != GameState.PLAYING)
+        {
+            if (playerAnim.enabled) playerAnim.enabled = false;
             return;
+        }
+
+        playerAnim.enabled = true;
 
         //elapsedJourney += calcJourneyPoint * Time.deltaTime;
         //JourneyPlayer = elapsedJourney;

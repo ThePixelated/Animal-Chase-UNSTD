@@ -16,7 +16,7 @@ public class PlayerData : MonoBehaviour
         {
             Data = loadedData;
             Debug.Log("DATA LOADED!");
-            SaveSystem.PrintJSONData();
+            //SaveSystem.PrintJSONData();
         }
         else
         {
@@ -26,6 +26,7 @@ public class PlayerData : MonoBehaviour
             Data.UserID = "UID" + Guid.NewGuid().ToString();
             Data.InfoPlayer = new InfoPlayer
             {
+                UserName = Data.UserID,
                 Miles = 0,
                 MainCurrency = 0,
                 TotalMainCurreny = 0,
@@ -35,16 +36,19 @@ public class PlayerData : MonoBehaviour
                 PlayTime = 0,
                 JoinedDate = DateTime.Now.ToString()
             };
-            Data.CountryData = flagDatabase.CountryDatas[76]; // hardcoded index "78 indonesia" harusnya tapi jadi iceland
+            Data.CountryData = new CountryData(); // hardcoded index "78 indonesia" harusnya tapi jadi iceland
+            Data.CountryData = flagDatabase.DictCountryData["Indonesia"];
 
             Data.ItemPlayer = new ItemPlayer();
 
             SavePlayerData();
 
-            SaveSystem.PrintJSONData();
-            Debug.Log(Data.InfoPlayer.JoinedDate);
+            //SaveSystem.PrintJSONData();
+            //Debug.Log(Data.InfoPlayer.JoinedDate);
         }
-        
+
+
+        Data.ItemPlayer.Totem = 2; // ngetest doank
     }
 
     public static void SetCountry(CountryData newData)
@@ -53,9 +57,9 @@ public class PlayerData : MonoBehaviour
         SavePlayerData();
     }
 
-    public static void SetUserID(string newData)
+    public static void SetUserName(string newData)
     {
-        Data.UserID = newData;
+        Data.InfoPlayer.UserName = newData;
         SavePlayerData();
     }
 
@@ -65,15 +69,15 @@ public class PlayerData : MonoBehaviour
         SavePlayerData();
     }
 
-    public static void SetMiles(int newData)
+    public static void SetInfoPlayer(int newData, ref int targetInfo)
     {
-        Data.InfoPlayer.Miles += newData;
+        targetInfo += newData;
         SavePlayerData();
     }
 
-    public static void SetMainCurrency(int newData)
+    public static void SetItemPlayer(int newData, ref int targetItem)
     {
-        Data.InfoPlayer.MainCurrency += newData;
+        targetItem = newData;
         SavePlayerData();
     }
 
@@ -84,66 +88,5 @@ public class PlayerData : MonoBehaviour
         // ....
 
         SaveSystem.SaveData(Data);
-    }
-
-    //private void Awake()
-    //{
-    //    LoadData();
-    //}
-
-    //public static void SetPlayerData(string key, float value) => PlayerPrefs.SetFloat(key, value);
-    //public static void SetPlayerData(string key, int value) => PlayerPrefs.SetInt(key, value);
-    //public static void SetPlayerData(string key, string value) => PlayerPrefs.SetString(key, value);
-
-    //private static void LoadData()
-    //{
-    //    if (PlayerPrefs.HasKey("Distance"))
-    //    {
-    //        int checkValDistance = PlayerPrefs.GetInt("", 0);
-
-    //        // .. validasi ke backend (ntar, belom gua setup)
-
-    //        //Distance = checkValDistance;
-    //    }
-
-    //    if (PlayerPrefs.HasKey("MainCurrency"))
-    //    {
-    //        int checkValMainCurrency = PlayerPrefs.GetInt("", 0);
-
-    //        // .. validasi ke backend (ntar, belom gua setup)
-
-    //        //Distance = checkValMainCurrency;
-    //    }
-    //}
-
-
-    // ini nyoba" doang bisa apa ngga (i've never tested it)
-    private void ComponentLoadData(string key, ref object dataType)
-    {
-        if (PlayerPrefs.HasKey(key))
-        {
-            object checkValData;
-            switch (dataType)
-            {
-                case int:
-                    checkValData = PlayerPrefs.GetInt(key, 0);
-                    break;
-                case float:
-                    checkValData = PlayerPrefs.GetFloat(key, 0);
-                    break;
-                case string:
-                    checkValData = PlayerPrefs.GetString(key, "0");
-                    break;
-                default:
-                    checkValData = null;
-                    break;
-            }
-
-            dataType = checkValData;
-
-            // .. validasi ke backend (ntar, belom gua setup)
-
-            //this.dataType = ;
-        }
     }
 }

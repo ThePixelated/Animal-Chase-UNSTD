@@ -32,7 +32,7 @@ public class UIFlag : MonoBehaviour
 
     private void Start()
     {
-        _countryData = flagDatabase.CountryDatas;
+        _countryData = flagDatabase.ListCountryData;
 
         for (int i = 0; i < _countryData.Count; i++)
         {

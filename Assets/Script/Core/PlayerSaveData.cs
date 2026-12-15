@@ -12,6 +12,7 @@ public class PlayerSaveData
 [Serializable]
 public class InfoPlayer
 {
+    public string UserName;
     public int Miles;
     public int MainCurrency;
     public int TotalMainCurreny;
@@ -23,7 +24,7 @@ public class InfoPlayer
 }
 
 [Serializable]
-public class ItemPlayer // DO NOT INTIALIZE
+public class ItemPlayer // JANGAN DI INTIALIZE
 {
     public int Totem;
 }

@@ -1,12 +1,13 @@
 using System.Collections;
 using TMPro;
-using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class UIEndPanel : MonoBehaviour
 {
 
     [SerializeField] private GameplayManager m_gameplayManager;
+    [SerializeField] private Button rewardButton;
 
     [Header("End Game Section")]
     [SerializeField] private TextMeshProUGUI distanceEndTxt;
@@ -16,7 +17,9 @@ public class UIEndPanel : MonoBehaviour
 
     [SerializeField] private float renderTextDur;
 
-    IEnumerator CounterConversion() // ad reward dimulai dari value terakhir, jangan jadi 0
+    public Button RewardButton { get {  return rewardButton; } set { rewardButton = value; } }
+
+    IEnumerator CounterConversion(float startValueMiles = 0, float startValueMc = 0, bool isStartValZero = true) // ad reward dimulai dari value terakhir, jangan jadi 0
     {
         float elapsedTime = 0f;
 
@@ -34,7 +37,7 @@ public class UIEndPanel : MonoBehaviour
             float easedT = Mathf.SmoothStep(0f, 1f, t);
 
             // Interpolate value
-            int displayedValue = Mathf.RoundToInt(Mathf.Lerp(0f, targetValue, easedT));
+            int displayedValue = Mathf.RoundToInt(Mathf.Lerp((isStartValZero ? 0f : startValueMiles), targetValue, easedT));
 
             milesEndTxt.text = $"Miles {displayedValue.ToString()}";
 
@@ -60,7 +63,7 @@ public class UIEndPanel : MonoBehaviour
             float easedT = Mathf.SmoothStep(0f, 1f, t);
 
             // Interpolate value
-            int displayedValue = Mathf.RoundToInt(Mathf.Lerp(0f, targetValue, easedT));
+            int displayedValue = Mathf.RoundToInt(Mathf.Lerp((isStartValZero ? 0f : startValueMc), targetValue, easedT));
 
             mainCurrencyEndTxt.text = $"Mc {displayedValue.ToString()}";
 
@@ -75,7 +78,7 @@ public class UIEndPanel : MonoBehaviour
 
     private Coroutine counterCoroutine;
 
-    public void ShowPanel()
+    public void ShowPanel(float startValueMiles = 0, float startValueMc = 0, bool isStartValZero = true)
     {
         distanceEndTxt.text = $"Distance {m_gameplayManager.Distance.ToString()}";
         collectibleEndTxt.text = $"Collectible {m_gameplayManager.Collectible.ToString()}";
@@ -83,6 +86,6 @@ public class UIEndPanel : MonoBehaviour
         if (counterCoroutine != null)
             StopCoroutine(counterCoroutine);
 
-        counterCoroutine = StartCoroutine(CounterConversion());
+        counterCoroutine = StartCoroutine(CounterConversion(startValueMiles, startValueMc, isStartValZero));
     }
 }
