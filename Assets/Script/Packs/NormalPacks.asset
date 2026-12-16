@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09d98e6bf71c983489ee969ff93556b5, type: 3}
+  m_Name: NormalPacks
+  m_EditorClassIdentifier: Assembly-CSharp::ShopPacks_SO
+  PackName: Normal Packs
+  AvailablePack:
+  - IndividualPackName: 
+    IndividualPacks:
+    - IndexCatalogue: 0
+      AnimalData:
+        Thumbnail: {fileID: 0}
+        AnimalObj: {fileID: 0}
+        AnimalType: 0
+        CollectibleType: 0
+        Tier: 0
+        TierColor: {r: 0, g: 0, b: 0, a: 0}
+    TierPercentage:
+    - key: 0
+      value: 100
+  - IndividualPackName: 
+    IndividualPacks:
+    - IndexCatalogue: 1
+      AnimalData:
+        Thumbnail: {fileID: 0}
+        AnimalObj: {fileID: 0}
+        AnimalType: 0
+        CollectibleType: 0
+        Tier: 0
+        TierColor: {r: 0, g: 0, b: 0, a: 0}
+    TierPercentage:
+    - key: 1
+      value: 100
+  - IndividualPackName: 
+    IndividualPacks:
+    - IndexCatalogue: 1
+      AnimalData:
+        Thumbnail: {fileID: 0}
+        AnimalObj: {fileID: 0}
+        AnimalType: 0
+        CollectibleType: 0
+        Tier: 0
+        TierColor: {r: 0, g: 0, b: 0, a: 0}
+    - IndexCatalogue: 1
+      AnimalData:
+        Thumbnail: {fileID: 0}
+        AnimalObj: {fileID: 0}
+        AnimalType: 0
+        CollectibleType: 0
+        Tier: 0
+        TierColor: {r: 0, g: 0, b: 0, a: 0}
+    - IndexCatalogue: 1
+      AnimalData:
+        Thumbnail: {fileID: 0}
+        AnimalObj: {fileID: 0}
+        AnimalType: 0
+        CollectibleType: 0
+        Tier: 0
+        TierColor: {r: 0, g: 0, b: 0, a: 0}
+    - IndexCatalogue: 1
+      AnimalData:
+        Thumbnail: {fileID: 0}
+        AnimalObj: {fileID: 0}
+        AnimalType: 0
+        CollectibleType: 0
+        Tier: 0
+        TierColor: {r: 0, g: 0, b: 0, a: 0}
+    TierPercentage:
+    - key: 1
+      value: 100

@@ -15,7 +15,7 @@ public class PlayerData : MonoBehaviour
         {
             Data = loadedData;
             Debug.Log("DATA LOADED!");
-            //SaveSystem.PrintJSONData();
+            SaveSystem.PrintJSONData();
         }
         else
         {

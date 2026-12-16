@@ -1082,18 +1082,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 246227869}
-        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
-        m_MethodName: StartGame
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &406616101
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2807,7 +2795,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControlManager
   playerMovement: {fileID: 728647961}
-  minSwipeDistance: 0.25
+  minSwipeDistance: 0.05
 --- !u!114 &728647961
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9173,7 +9161,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2075429085}
-  - component: {fileID: 2075429084}
   - component: {fileID: 2075429086}
   - component: {fileID: 2075429087}
   m_Layer: 0
@@ -9183,18 +9170,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &2075429084
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2075429083}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d028d0f974adb784aace748d30f752ef, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HomePageHUD
 --- !u!4 &2075429085
 Transform:
   m_ObjectHideFlags: 0
