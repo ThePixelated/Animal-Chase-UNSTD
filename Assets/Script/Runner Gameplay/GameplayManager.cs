@@ -64,6 +64,7 @@ public class GameplayManager : MonoBehaviour
 
     private void Initialization()
     {
+        parentGameplayVieweport.SetActive(true);
         gameplayViewport.SetActive(true);
         pauseViewport.SetActive(false);
         endGameViewport.SetActive(false);

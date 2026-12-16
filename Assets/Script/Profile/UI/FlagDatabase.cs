@@ -11,6 +11,8 @@ public class FlagDatabase : ScriptableObject
 
     private void OnValidate()
     {
+        DictCountryData.Clear();
+
         foreach (var item in ListCountryData)
         {
             DictCountryData.Add(item.CountryName, item);

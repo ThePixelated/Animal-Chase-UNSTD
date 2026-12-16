@@ -8,6 +8,7 @@ public class AnimalData
     public string Name;
     public bool isFavorite;
     public bool isLocked;
+    public int AnimalValue;
     public AnimalStats Stats;
     public BaseDataAnimal Base;
 }

@@ -29,8 +29,8 @@ public class GameManager : MonoBehaviour
         SetGameState(GameState.PLAYING);
     }
 
-    public void PauseState() { CurrentGameState = GameState.PAUSE; } // For button purposes
-    public void PlayState() { StartGame(); } // For button purposes
+    //public void PauseState() { CurrentGameState = GameState.PAUSE; } // For button purposes
+    //public void PlayState() { StartGame(); } // For button purposes
     public static void SetGameState(GameState targetState) { CurrentGameState = targetState; }
 
     public void GoToScene(string targetScene) => SceneManager.LoadScene(targetScene);

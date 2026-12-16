@@ -35,12 +35,12 @@ public class PlayerData : MonoBehaviour
                 PlayTime = 0,
                 JoinedDate = DateTime.Now.ToString()
             };
-            Data.CountryData = new CountryData(); // hardcoded index "78 indonesia" harusnya tapi jadi iceland
-            Data.CountryData = flagDatabase.DictCountryData["Indonesia"];
+            Data.CountryData = new CountryData();
+            Data.CountryData = flagDatabase.DictCountryData["Indonesia"]; // ada indonesia coyy
             Data.ItemPlayer = new ItemPlayer();
             Data.AnimalInUse = 0;
-            Data.AnimalSanctuary = new List<AnimalData>();
-            Data.AnimalSanctuary = innitialAnimal.AnimalData;
+            Data.AnimalSanctuary = new List<AnimalData>(innitialAnimal.AnimalData);
+            //Data.AnimalSanctuary = innitialAnimal.AnimalData;
             Data.AnimalCollection = new AnimalCollection();
 
             SavePlayerData();
@@ -83,6 +83,16 @@ public class PlayerData : MonoBehaviour
         SavePlayerData();
     }
 
+    public static void SetRefPlayerData(int newData, ref int targetItem)
+    {
+        targetItem = newData;
+        SavePlayerData();
+}
+
+public static void AnimalSanctuaryRemove(int dataIndex)
+    {
+        Data.AnimalSanctuary.RemoveAt(dataIndex);
+    }
 
     private static void SavePlayerData()
     {

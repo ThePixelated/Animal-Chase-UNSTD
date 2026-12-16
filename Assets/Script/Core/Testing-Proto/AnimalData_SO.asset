@@ -14,8 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AnimalData_SO
   AnimalData:
   - Name: Alek
-    isFavorite: 0
+    isFavorite: 1
     isLocked: 0
+    AnimalValue: 100
     Stats:
       idkman: 0
     Base:
@@ -28,6 +29,7 @@ MonoBehaviour:
   - Name: Mamat
     isFavorite: 0
     isLocked: 0
+    AnimalValue: 100
     Stats:
       idkman: 0
     Base:
@@ -37,9 +39,10 @@ MonoBehaviour:
       CollectibleType: 0
       Tier: 0
       TierColor: {r: 0.4403279, g: 0.9339623, b: 0.33922213, a: 1}
-  - Name: Sucipto
-    isFavorite: 0
-    isLocked: 0
+  - Name: Jamal
+    isFavorite: 1
+    isLocked: 1
+    AnimalValue: 600
     Stats:
       idkman: 0
     Base:
@@ -49,21 +52,10 @@ MonoBehaviour:
       CollectibleType: 0
       Tier: 0
       TierColor: {r: 0.4392157, g: 0.93333334, b: 0.34117648, a: 1}
-  - Name: Jamal
-    isFavorite: 0
-    isLocked: 0
-    Stats:
-      idkman: 0
-    Base:
-      Thumbnail: {fileID: 21300000, guid: e0a342832e06a664882eafced6069efe, type: 3}
-      AnimalObj: {fileID: 5068283768186075283, guid: c13bd87c8d00a874e8ec3f2d516a600c, type: 3}
-      AnimalType: 15
-      CollectibleType: 0
-      Tier: 1
-      TierColor: {r: 0.21560162, g: 0.4343877, b: 0.8018868, a: 1}
   - Name: Lebron James
-    isFavorite: 0
+    isFavorite: 1
     isLocked: 0
+    AnimalValue: 280
     Stats:
       idkman: 0
     Base:
@@ -73,15 +65,29 @@ MonoBehaviour:
       CollectibleType: 0
       Tier: 2
       TierColor: {r: 0.56879693, g: 0.0141509175, b: 1, a: 1}
-  - Name: el kecepatan
+  - Name: samlekom mamang
     isFavorite: 0
-    isLocked: 0
+    isLocked: 1
+    AnimalValue: 700
+    Stats:
+      idkman: 0
+    Base:
+      Thumbnail: {fileID: 21300000, guid: e0a342832e06a664882eafced6069efe, type: 3}
+      AnimalObj: {fileID: 5068283768186075283, guid: c13bd87c8d00a874e8ec3f2d516a600c, type: 3}
+      AnimalType: 16
+      CollectibleType: 0
+      Tier: 1
+      TierColor: {r: 0.015686274, g: 0.67654264, b: 1, a: 1}
+  - Name: el kecepatan
+    isFavorite: 1
+    isLocked: 1
+    AnimalValue: 1600
     Stats:
       idkman: 0
     Base:
       Thumbnail: {fileID: 21300000, guid: bbc0592b709e1554bb18b3385c5261b8, type: 3}
       AnimalObj: {fileID: 1339771389299023060, guid: a1619a845a4f2474fbbdf0b7e2320f7e, type: 3}
-      AnimalType: 19
+      AnimalType: 0
       CollectibleType: 0
       Tier: 3
-      TierColor: {r: 1, g: 0.372152, b: 0.18396229, a: 1}
+      TierColor: {r: 1, g: 0.37254903, b: 0.18431373, a: 1}
